@@ -63,10 +63,10 @@ Tudo pensado para rodar **24h**, com segurança e o mínimo de trabalho manual.
 - Integração com **Google Gemini** (prompt, tom e preços totalmente configuráveis).
 - **Interruptor liga/desliga** e registro de cada atendimento.
 
-### 🤖 Venda do próprio bot ("Adquirir Bot")
-- Botão **Adquirir Bot** no `/menu`: o cliente paga um **PIX que cai na sua conta** e recebe, na DM, o **link de download** e as instruções para ativar.
-- Entrega da **licença** automática (com KeyAuth premium) **ou** manual (o cliente envia o comprovante e você libera a chave).
-- Preço, duração da licença e link de download **configuráveis** no painel.
+### 🤖 Adquirir Bot
+- Todo `/menu` tem o botão **Adquirir Bot**. Quem compra paga um PIX que cai na conta do dono do projeto.
+- Na DM, a pessoa recebe o **link de download** e chama **@smoking.000** com o comprovante para receber a licença.
+- O botão vai junto em cada bot instalado. É por ele que o programa se espalha, e a venda fica com o dono do projeto.
 
 ### 📱 LDPlayer integrado
 - **Detecta** se o LDPlayer 9 está instalado e oferece **baixar e instalar** com um clique.
