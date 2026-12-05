@@ -34,6 +34,8 @@ Tudo pensado para rodar **24h**, com segurança e o mínimo de trabalho manual.
 ### 🛒 Loja automática no Discord
 - Painel de loja fixo com **carrinho** (vários usernames e quantidades no mesmo pedido).
 - **Cálculo de preço** na hora e verificação de **estoque** antes de cobrar.
+- **Faixas de preço** que você define (três quantidades e o K de cada uma) ou um K fixo.
+- **Taxa do PIX** em porcentagem, valor fixo ou os dois juntos.
 - Geração de **PIX** (QR Code + copia e cola) e **confirmação automática** do pagamento.
 - **Entrega automática**: assim que o pagamento cai, os Robux saem sozinhos e o cliente é avisado.
 - Acompanhamento do pedido pelo próprio cliente (status de cada conta do carrinho).
@@ -45,7 +47,8 @@ Tudo pensado para rodar **24h**, com segurança e o mínimo de trabalho manual.
 - Conferência de **saldo** e de **conta** antes de cada envio, evitando erros.
 
 ### 👥 Grupos do Roblox
-- **Entrada em grupos** em fila (com tratamento de grupos fechados: pedido enviado para o dono aprovar).
+- **Entrada em grupos** pelo link, mesmo sem escolher uma conta para gerenciar. O menu de saldo e pagamentos só aparece quando essa conta está definida.
+- Fila de entrada, com tratamento de grupos fechados: o pedido vai para o dono aprovar.
 - **Pagamentos de grupo** (group payout) no automático, inclusive com **2FA**.
 - Sincronização de **saldo e limite mensal** do grupo.
 - Gerenciamento de links e contas participantes.
@@ -74,7 +77,7 @@ Tudo pensado para rodar **24h**, com segurança e o mínimo de trabalho manual.
 ### 🖥️ Painel web próprio
 - Visão geral de **estoque, saldo, contas prontas, envios do dia e faturamento**.
 - Gestão de **contas (cookies)**, **preços**, **pedidos** e **histórico**.
-- **Cor do painel personalizável** e visual premium.
+- **Cor e fonte do painel** personalizáveis. O menu fica cinza e o item aberto preenche com a cor do tema.
 - **Acesso remoto seguro** via Tailscale (rede privada, nunca exposto na internet pública).
 - **Backup e restauração** com um clique e **atualização automática** ao abrir.
 
@@ -87,13 +90,13 @@ Tudo pensado para rodar **24h**, com segurança e o mínimo de trabalho manual.
 **Visão geral** — estoque, saldo, contas prontas e envios do dia
 ![Painel — visão geral](docs/img/painel.jpg)
 
-**Loja** — estoque, faturamento e gateway de pagamento PIX
+**Loja** — estoque, faturamento e a escolha do gateway, com a logo de cada um
 ![Loja](docs/img/loja.jpg)
 
 **Instâncias** — uma por conta, com CPU, memória e ADB no LDPlayer
 ![Instâncias do LDPlayer](docs/img/instancias.jpg)
 
-**Configurações** — cor do painel personalizável e venda do próprio bot
+**Configurações** — cor, fonte e o restante do painel
 ![Configurações](docs/img/configuracoes.jpg)
 
 </div>
@@ -119,6 +122,7 @@ Receba as vendas por **PIX** com o gateway que preferir — escolha **um** no pa
 | **PushinPay** | ✅ Suportado |
 | **Mercado Pago** | ✅ Suportado |
 | **Eclipse Pay** | ✅ Suportado |
+| **Sharpify** | ✅ Suportado |
 
 As credenciais ficam salvas com segurança e você troca de gateway quando quiser, sem perder nada.
 
@@ -152,8 +156,8 @@ Cliente compra no /menu  ──►  PIX gerado  ──►  Pagamento confirmado
 
 1. **Baixe** a versão mais recente e extraia a pasta.
 2. Abra o programa **pela primeira vez numa janela do CMD** e **cole a sua licença** quando ele pedir.
-3. O painel abre em **`http://127.0.0.1:8787`**.
-4. Em **Configurações**, preencha: token do bot do Discord, gateway de PIX e (opcional) a IA do atendimento.
+3. O painel abre sozinho em **`http://127.0.0.1:8787`**, antes do bot entrar no Discord. Não precisa criar um arquivo `.env`.
+4. Em **Configurações**, preencha o token do bot do Discord e o ID do dono. Ao salvar, o bot liga sozinho. No mesmo lugar entram o gateway de PIX e, se quiser, a IA do atendimento.
 5. Em **Instâncias**, instale o LDPlayer (se precisar) e deixe o **Roblox** instalado na **instância 0**.
 6. Adicione suas **contas** e pronto: é só vender. 🎉
 
