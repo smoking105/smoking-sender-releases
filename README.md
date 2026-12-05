@@ -80,6 +80,26 @@ Tudo pensado para rodar **24h**, com segurança e o mínimo de trabalho manual.
 
 ---
 
+## 📸 O painel por dentro
+
+<div align="center">
+
+**Visão geral** — estoque, saldo, contas prontas e envios do dia
+![Painel — visão geral](docs/img/painel.jpg)
+
+**Loja** — estoque, faturamento e gateway de pagamento PIX
+![Loja](docs/img/loja.jpg)
+
+**Instâncias** — uma por conta, com CPU, memória e ADB no LDPlayer
+![Instâncias do LDPlayer](docs/img/instancias.jpg)
+
+**Configurações** — cor do painel personalizável e venda do próprio bot
+![Configurações](docs/img/configuracoes.jpg)
+
+</div>
+
+---
+
 ## 🔒 Segurança e proteção
 
 - **Código protegido:** todo o código do bot é compilado em **binário nativo** — não é possível abrir e ler o código-fonte.
