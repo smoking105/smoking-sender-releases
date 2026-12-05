@@ -1,2 +1,172 @@
-# smoking-sender-releases
-Smoking Sender - downloads do programa
+<div align="center">
+
+# 🚀 Smoking Sender
+
+### Automação completa de vendas e envios de Robux no Discord
+
+**Venda, entregue e gerencie Robux no automático — com painel próprio, pagamentos via PIX e envio pelo LDPlayer rodando em segundo plano.**
+
+[![Plataforma](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)](#-requisitos)
+[![Discord](https://img.shields.io/badge/Discord-Bot-5865F2?logo=discord&logoColor=white)](#-no-discord)
+[![PIX](https://img.shields.io/badge/Pagamentos-PIX-32BCAD?logo=pix&logoColor=white)](#-pagamentos)
+[![Proteção](https://img.shields.io/badge/Código-Binário%20Nativo-8A2BE2)](#-segurança-e-proteção)
+
+</div>
+
+---
+
+## 📖 Visão geral
+
+O **Smoking Sender** é um sistema completo para quem revende **Robux**. Ele junta, num só lugar:
+
+- Uma **loja no Discord** onde o cliente compra e paga por **PIX** — e recebe os Robux **sozinho**, sem você fazer nada.
+- O **envio automático** dos Robux pelo recurso **Roblox Plus (Premium)**, usando o **LDPlayer** em segundo plano (o seu PC continua livre).
+- Um **painel web próprio** para você controlar tudo: contas, estoque, instâncias, preços, divulgação, atendimento e configurações.
+- **Divulgação automática** e **atendimento com IA** nos seus servidores e DMs.
+- Gestão de **grupos do Roblox**: entrada em fila e **pagamentos de grupo** (group payout) no automático.
+
+Tudo pensado para rodar **24h**, com segurança e o mínimo de trabalho manual.
+
+---
+
+## ✨ O que o bot faz
+
+### 🛒 Loja automática no Discord
+- Painel de loja fixo com **carrinho** (vários usernames e quantidades no mesmo pedido).
+- **Cálculo de preço** na hora e verificação de **estoque** antes de cobrar.
+- Geração de **PIX** (QR Code + copia e cola) e **confirmação automática** do pagamento.
+- **Entrega automática**: assim que o pagamento cai, os Robux saem sozinhos e o cliente é avisado.
+- Acompanhamento do pedido pelo próprio cliente (status de cada conta do carrinho).
+
+### ⚡ Envio de Robux (Roblox Plus)
+- Envio direto de uma conta com **Roblox Plus** para **um ou vários** usuários.
+- Roda pelo **LDPlayer em segundo plano** (toques via ADB — não usa o mouse/teclado do PC).
+- **Fila inteligente** de envios, com confirmação por **PIN** nas ações sensíveis.
+- Conferência de **saldo** e de **conta** antes de cada envio, evitando erros.
+
+### 👥 Grupos do Roblox
+- **Entrada em grupos** em fila (com tratamento de grupos fechados: pedido enviado para o dono aprovar).
+- **Pagamentos de grupo** (group payout) no automático, inclusive com **2FA**.
+- Sincronização de **saldo e limite mensal** do grupo.
+- Gerenciamento de links e contas participantes.
+
+### 📣 Divulgação automática
+- Publica e **atualiza mensagens** de divulgação nos canais escolhidos.
+- **Interruptor liga/desliga** direto no painel.
+- Usa os **emojis personalizados** do seu bot.
+
+### 💬 Atendimento com IA
+- Responde clientes na **DM** e em menções, em português, de forma natural.
+- Integração com **Google Gemini** (prompt, tom e preços totalmente configuráveis).
+- **Interruptor liga/desliga** e registro de cada atendimento.
+
+### 🤖 Venda do próprio bot ("Adquirir Bot")
+- Botão **Adquirir Bot** no `/menu`: o cliente paga um **PIX que cai na sua conta** e recebe, na DM, o **link de download** e as instruções para ativar.
+- Entrega da **licença** automática (com KeyAuth premium) **ou** manual (o cliente envia o comprovante e você libera a chave).
+- Preço, duração da licença e link de download **configuráveis** no painel.
+
+### 📱 LDPlayer integrado
+- **Detecta** se o LDPlayer 9 está instalado e oferece **baixar e instalar** com um clique.
+- **Uma instância por conta**, criadas a partir de uma base com o Roblox já instalado.
+- Ajuste de **CPU e memória** por instância (com recomendação automática pro seu PC).
+- Ativação de **ADB** em massa e controle de ligar/desligar/ver tela de cada instância.
+
+### 🖥️ Painel web próprio
+- Visão geral de **estoque, saldo, contas prontas, envios do dia e faturamento**.
+- Gestão de **contas (cookies)**, **preços**, **pedidos** e **histórico**.
+- **Cor do painel personalizável** e visual premium.
+- **Acesso remoto seguro** via Tailscale (rede privada, nunca exposto na internet pública).
+- **Backup e restauração** com um clique e **atualização automática** ao abrir.
+
+---
+
+## 🔒 Segurança e proteção
+
+- **Código protegido:** todo o código do bot é compilado em **binário nativo** — não é possível abrir e ler o código-fonte.
+- **Licenciamento KeyAuth:** o programa é liberado por **chave de licença**, validada a cada abertura.
+- **Seus dados ficam no seu PC:** tokens, cookies, PIN e credenciais ficam **só na sua máquina** — nunca são embutidos no programa distribuído.
+- **Painel local e privado:** acesso protegido por token em `127.0.0.1`, com opção de acesso remoto por **rede privada**.
+- **PIN** nas ações sensíveis e cookies conferidos direto na Roblox.
+
+---
+
+## 💳 Pagamentos
+
+Receba as vendas por **PIX** com o gateway que preferir — escolha **um** no painel:
+
+| Gateway | Status |
+|---|---|
+| **PushinPay** | ✅ Suportado |
+| **Mercado Pago** | ✅ Suportado |
+| **Eclipse Pay** | ✅ Suportado |
+
+As credenciais ficam salvas com segurança e você troca de gateway quando quiser, sem perder nada.
+
+---
+
+## 🧩 Como funciona (resumo)
+
+```
+Cliente compra no /menu  ──►  PIX gerado  ──►  Pagamento confirmado
+                                                      │
+                                                      ▼
+            Robux enviados automaticamente (LDPlayer + Roblox Plus)
+                                                      │
+                                                      ▼
+                        Cliente recebe o aviso de entrega ✅
+```
+
+---
+
+## 💻 Requisitos
+
+- **Windows 10 ou 11**
+- **LDPlayer 9** (o próprio bot ajuda a instalar)
+- Uma ou mais contas do Roblox com **Roblox Plus (Premium)**
+- Um **bot do Discord** (token) e uma conta de gateway de **PIX**
+- **Licença** do Smoking Sender
+
+---
+
+## ▶️ Primeiros passos
+
+1. **Baixe** a versão mais recente e extraia a pasta.
+2. Abra o programa **pela primeira vez numa janela do CMD** e **cole a sua licença** quando ele pedir.
+3. O painel abre em **`http://127.0.0.1:8787`**.
+4. Em **Configurações**, preencha: token do bot do Discord, gateway de PIX e (opcional) a IA do atendimento.
+5. Em **Instâncias**, instale o LDPlayer (se precisar) e deixe o **Roblox** instalado na **instância 0**.
+6. Adicione suas **contas** e pronto: é só vender. 🎉
+
+---
+
+## 🎮 No Discord
+
+- `/menu` — abre a **loja** para o cliente comprar Robux e **Adquirir Bot**.
+- `/enviar` — (dono) envia Robux direto, sem pagamento.
+- `/fila` — (dono) mostra os envios na fila.
+- `/pin` — (dono) define ou troca o PIN de segurança.
+
+---
+
+## 📞 Contato e suporte
+
+Ficou com dúvida, quer comprar ou precisa de suporte? Fale comigo:
+
+<div align="center">
+
+### 💬 Discord: **`@smoking.000`**
+### 📱 WhatsApp: **[+63 995 188 6276](https://wa.me/639951886276)**
+
+</div>
+
+> Atendimento direto com o dono do projeto. Chame a qualquer momento! 🚀
+
+---
+
+<div align="center">
+
+**Smoking Sender** — feito para revendedores que querem vender Robux no automático, com segurança e profissionalismo.
+
+*Todos os direitos reservados. Uso mediante licença.*
+
+</div>
