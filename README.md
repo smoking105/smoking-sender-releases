@@ -19,9 +19,11 @@
 
 O **Smoking Sender** é um sistema completo para quem revende **Robux**. Ele junta, num só lugar:
 
-- Uma **loja no Discord** onde o cliente compra e paga por **PIX** — e recebe os Robux **sozinho**, sem você fazer nada.
+- Uma **loja no Discord** onde o cliente compra e paga por **PIX** — e recebe os Robux **sozinho**, sem você fazer nada. Os comandos funcionam na **DM e nos canais do servidor**.
+- Um **cartão de compra** no canal que você escolher: foto do Discord de quem pagou, quantia de Robux e valor.
 - O **envio automático** dos Robux pelo recurso **Roblox Plus (Premium)**, usando o **LDPlayer** em segundo plano (o seu PC continua livre).
 - Um **painel web próprio** para você controlar tudo: contas, estoque, instâncias, preços, divulgação, atendimento e configurações.
+- **Modo VPN** opcional: a conta do Discord entra pela extensão do navegador, na internet dele.
 - **Divulgação automática** e **atendimento com IA** nos seus servidores e DMs.
 - Gestão de **grupos do Roblox**: entrada em fila e **pagamentos de grupo** (group payout) no automático.
 
@@ -38,12 +40,13 @@ Tudo pensado para rodar **24h**, com segurança e o mínimo de trabalho manual.
 - **Taxa do PIX** em porcentagem, valor fixo ou os dois juntos.
 - Geração de **PIX** (QR Code + copia e cola) e **confirmação automática** do pagamento.
 - **Entrega automática**: assim que o pagamento cai, os Robux saem sozinhos e o cliente é avisado.
+- **Aviso no servidor**: quando o pedido é entregue, o canal configurado recebe um cartão com a **foto do Discord** de quem comprou, a **quantia** e o **valor**. A legenda é opcional.
 - Acompanhamento do pedido pelo próprio cliente (status de cada conta do carrinho).
 
 ### ⚡ Envio de Robux (Roblox Plus)
 - Envio direto de uma conta com **Roblox Plus** para **um ou vários** usuários.
 - Roda pelo **LDPlayer em segundo plano** (toques via ADB — não usa o mouse/teclado do PC).
-- **Fila inteligente** de envios, com confirmação por **PIN** nas ações sensíveis.
+- **Fila inteligente** de envios. O **PIN** é opcional: dá para definir, trocar ou remover. Sem PIN, o envio segue direto.
 - Conferência de **saldo** e de **conta** antes de cada envio, evitando erros.
 
 ### 👥 Grupos do Roblox
@@ -57,6 +60,12 @@ Tudo pensado para rodar **24h**, com segurança e o mínimo de trabalho manual.
 - Publica e **atualiza mensagens** de divulgação nos canais escolhidos.
 - **Interruptor liga/desliga** direto no painel.
 - Usa os **emojis personalizados** do seu bot.
+
+### 🌐 Modo VPN
+- A conta do Discord entra pela extensão **Smoking Sender VPN**, usando a internet do navegador (útil com uma VPN ligada nesse navegador).
+- Em **Configurações**, ligue o Modo VPN, abra as extensões do navegador, ative o modo do desenvolvedor e use **Carregar sem compactação** na pasta `extensao`, ao lado do programa.
+- Cole o token no ícone da extensão. Ele fica no navegador, não no painel.
+- A divulgação e o atendimento da conta só começam depois que a extensão conecta. O bot oficial, o PIX, a IA e o LDPlayer continuam na rede do PC.
 
 ### 💬 Atendimento com IA
 - Responde clientes na **DM** e em menções, em português, de forma natural.
@@ -109,7 +118,7 @@ Tudo pensado para rodar **24h**, com segurança e o mínimo de trabalho manual.
 - **Licenciamento KeyAuth:** o programa é liberado por **chave de licença**, validada a cada abertura.
 - **Seus dados ficam no seu PC:** tokens, cookies, PIN e credenciais ficam **só na sua máquina** — nunca são embutidos no programa distribuído.
 - **Painel local e privado:** acesso protegido por token em `127.0.0.1`, com opção de acesso remoto por **rede privada**.
-- **PIN** nas ações sensíveis e cookies conferidos direto na Roblox.
+- **PIN opcional** nas ações sensíveis. Dá para remover no painel; o autenticador desliga junto. Cookies conferidos direto na Roblox.
 
 ---
 
@@ -137,7 +146,7 @@ Cliente compra no /menu  ──►  PIX gerado  ──►  Pagamento confirmado
             Robux enviados automaticamente (LDPlayer + Roblox Plus)
                                                       │
                                                       ▼
-                        Cliente recebe o aviso de entrega ✅
+     Cliente recebe o aviso  ·  o canal do servidor recebe o cartão da compra ✅
 ```
 
 ---
@@ -165,10 +174,18 @@ Cliente compra no /menu  ──►  PIX gerado  ──►  Pagamento confirmado
 
 ## 🎮 No Discord
 
+Os comandos funcionam na **DM** e nos **canais do servidor**. Dá para autorizar o bot no servidor ou como aplicativo de usuário.
+
 - `/menu` — abre a **loja** para o cliente comprar Robux e **Adquirir Bot**.
+- `/comprar` — abre o carrinho.
+- `/calcular` — calcula o preço em reais ou quantos Robux um valor compra.
+- `/meuspedidos` — o cliente vê os pedidos dele.
+- `/config` — (dono) preços da loja e o **canal do cartão de compra**. A legenda é opcional (`{cliente}`, `{nome}`, `{robux}`, `{valor}`, `{pedido}`, `{contas}`).
+- `/pedidos` — (dono) últimos pedidos da loja.
+- `/reentregar` — (dono) põe de novo na fila um pedido pago que deu problema.
 - `/enviar` — (dono) envia Robux direto, sem pagamento.
 - `/fila` — (dono) mostra os envios na fila.
-- `/pin` — (dono) define ou troca o PIN de segurança.
+- `/pin` — (dono) define ou troca o PIN. Para tirar o PIN, use o painel.
 
 ---
 
