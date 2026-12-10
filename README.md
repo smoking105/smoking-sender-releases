@@ -173,14 +173,22 @@ Tudo pensado para rodar **24h**, com segurança e o mínimo de trabalho manual.
 **Visão geral** — estoque, saldo, contas prontas e envios do dia
 ![Painel — visão geral](docs/img/painel.jpg)
 
-**Loja** — estoque, faturamento e a escolha do gateway
+**Loja** — estoque, reservas, faturamento por período e o gráfico do mês
 ![Loja](docs/img/loja.jpg)
+
+**Pedidos** — andamento de cada conta, reentregar ou mandar para a carteira do cliente
+![Pedidos da loja](docs/img/pedidos.jpg)
+
+**Contas** — saldo, quanto cada conta pode enviar hoje e copiar `User:Pass` ou cookie
+![Contas](docs/img/contas.jpg)
 
 **Instâncias** — uma por conta, com CPU, memória e ADB no LDPlayer
 ![Instâncias do LDPlayer](docs/img/instancias.jpg)
 
-**Configurações** — cor, fonte e o restante do painel
+**Configurações** — Discord, a conta da janela do bot, Gemini, cor e fonte do painel
 ![Configurações](docs/img/configuracoes.jpg)
+
+<sub>Prints com dados de exemplo.</sub>
 
 </div>
 
